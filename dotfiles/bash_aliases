@@ -5,3 +5,4 @@ alias g='git'
 alias gf='git f'
 alias gst='git status'
 
+alias gtg='cd ~/git/'
