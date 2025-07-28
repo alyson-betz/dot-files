@@ -6,3 +6,5 @@ alias gf='git f'
 alias gst='git status'
 
 alias gtg='cd ~/git/'
+
+alias update-all='sudo apt update -y && sudo apt full-upgrade -y && sudo apt autoremove -y && sudo apt clean -y && sudo apt autoclean -y' 
