@@ -15,6 +15,7 @@ return {
             vim.keymap.set('n', '<C-f>', builtin.live_grep, {})
             vim.keymap.set('n', '<C-s>', builtin.lsp_document_symbols, {})
             vim.keymap.set('n', '<leader><Tab>', builtin.buffers, {})
+            vim.keymap.set('n', '<C-n>', builtin.lsp_references, {})
         end
     },
     {
