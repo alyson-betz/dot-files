@@ -6,7 +6,13 @@ return {
         'nvim-tree/nvim-web-devicons',
         'MunifTanjim/nui.nvim',
     },
+    enabled = false,
     config = function()
+        require("neo-tree").setup({
+            window = {
+                position = "current",
+            },
+        })
         vim.keymap.set('n', '<leader>t', ':Neotree filesystem reveal right<CR>')
     end
 }

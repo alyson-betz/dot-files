@@ -42,15 +42,15 @@ return {
     --     -- enabled = true,
     --     config = function()
     --         vim.g.gruvbox_transparent = true
-    --         vim.cmd([[colorscheme gruvbox-flat]])
+            -- vim.cmd([[colorscheme gruvbox-flat]])
     --     end,
     -- },
-    -- {
-    --     'sainnhe/everforest',
-    --     config = function()
-    --         vim.cmd.colorscheme 'everforest'
-    --     end
-    -- },
+    {
+        'sainnhe/everforest',
+        config = function()
+            -- vim.cmd.colorscheme 'everforest'
+        end
+    },
     {
         'rebelot/kanagawa.nvim',
         config = function()
